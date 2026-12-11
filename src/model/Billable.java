@@ -1,12 +1,11 @@
-// OOP: Interface, Overloading
+/* OOP concepts: Interface (Abstraction), Method Overloading */
 
 package model;
 
-// Every vehicle must be able to calculate a rental fee
-public interface Billable 
-{
+// every vehicle must have a fee calculation
+public interface Billable {
     double calculateRentalFee(int days);
 
-    // same method but with a discount
+    // same name, extra parameter -> overloading
     double calculateRentalFee(int days, double discountPercent);
 }
