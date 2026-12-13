@@ -1,5 +1,5 @@
-/* OOP concepts: Abstraction (abstract class), Interface, Inheritance (parent class),
-Encapsulation, Method Overloading, Overriding (Polymorphism), Exception Handling */
+// OOP concepts: Abstraction (abstract class), Interface, Inheritance (parent class),
+// Encapsulation, Method Overloading, Overriding (Polymorphism), Exception Handling 
 
 package model;
 
@@ -20,15 +20,18 @@ public abstract class Vehicle implements Billable {
         this.status = "Available";  // new vehicle is always available
     }
 
-    // makes the correct vehicle object from the type text
+        // makes the correct vehicle object from the type text
     public static Vehicle create(String type, String regNo, String brand, double dailyRate) {
         return switch (type) {
+            case "Car" -> new Car(regNo, brand, dailyRate);
             case "Van" -> new Van(regNo, brand, dailyRate);
             case "SUV" -> new SUV(regNo, brand, dailyRate);
             case "Bus" -> new Bus(regNo, brand, dailyRate);
             case "Motorbike" -> new Motorbike(regNo, brand, dailyRate);
             case "ThreeWheeler" -> new ThreeWheeler(regNo, brand, dailyRate);
-            default -> new Car(regNo, brand, dailyRate);
+            case "Truck" -> new Truck(regNo, brand, dailyRate);
+            case "Scooter" -> new Scooter(regNo, brand, dailyRate);
+            default -> throw new IllegalArgumentException("Unknown vehicle type: " + type);
         };
     }
 
