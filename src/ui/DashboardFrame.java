@@ -105,7 +105,7 @@ public class DashboardFrame extends JFrame {
 
         // form on the left
         JPanel form = createFormCard("Vehicle Details");
-        cmbVehicleType = new JComboBox<>(new String[]{"Car", "Van", "SUV", "Bus", "Motorbike", "ThreeWheeler"});
+        cmbVehicleType = new JComboBox<>(new String[]{"Car", "Van", "SUV", "Bus", "Motorbike", "ThreeWheeler", "Truck", "Scooter"});
         txtRegNo = new JTextField();
         txtBrand = new JTextField();
         txtDailyRate = new JTextField();
