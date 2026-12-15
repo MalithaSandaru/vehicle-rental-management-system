@@ -12,7 +12,7 @@ public class Main {
             // if theme fails, app still works with normal look
             System.err.println("FlatLaf theme not loaded: " + e.getMessage());
         }
-        // open swing windows on the swing thread
+        // open swing windows on the swing threads
         SwingUtilities.invokeLater(() -> new LoginFrame().setVisible(true));
     }
 }
